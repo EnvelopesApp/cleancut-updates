@@ -1,44 +1,16 @@
-# CleanCut Releases
+# CleanCut for Mac: downloads
 
-This public repository hosts CleanCut's signed macOS releases.
+**[CleanCut for Mac](https://builtuseful.com/)** mutes the swearing in videos you already have, makes them play on your TV, and adds English subtitles. Pick one job or all of them. It runs on your Mac and never uploads your videos.
 
-## Current release
+- **[Download the latest version](https://github.com/EnvelopesApp/cleancut-updates/releases/latest/download/CleanCut.dmg)** (1.7 GB). For Macs with Apple silicon on macOS 14 or later.
+- 3 videos free, then $5 a month.
+- What it does, a before and after you can hear, and help: **[builtuseful.com](https://builtuseful.com/)**
 
-- App: `1.0.39`
-- Engine: `1.12.5`
-- Asset: `CleanCut.dmg`
-- Size: `2,090,813,192` bytes
-- SHA-256:
-  `29f1555722a7f09fceda5b615f511d674606d86e246abb771d38342386c2f47a`
-- Platform: Apple Silicon, macOS 14 or later
-- Stable URL:
-  <https://github.com/EnvelopesApp/cleancut-updates/releases/latest/download/CleanCut.dmg>
+It listens to the sound, so it doesn't need subtitles, and only the word goes quiet. The original sound is always kept, so you can undo any mute.
 
-The current app queries the GitHub Releases API on launch. When the latest tag
-is newer than the installed version, it offers the customer the complete signed
-and notarized DMG. CleanCut never patches its own installed bundle.
+This page only holds the downloads and the update feed the app checks. The app isn't open source. It isn't the CleanCut for Apple TV, and it isn't Clean Cut, the free Mac app.
 
-## Publishing
+Bought it for an Intel Mac or a Windows PC before? Your version is under [Older versions](https://builtuseful.com/support.html#older).
 
-Publishing is driven from the private/local app source:
-
-```bash
-cd ~/Developer/video_censor_desktop
-tool/release_mac.sh
-tool/sign_notarize_release.sh --publish
-```
-
-The second script creates or updates the versioned `vX.Y.Z` release, uploads
-`CleanCut.dmg`, and marks that release latest. The website uses the stable URL
-above, so no website edit is required for a normal app update.
-
-Never reuse a tag for a different version. Verify the release asset's size and
-SHA-256 after publishing.
-
-## Retired updater
-
-Files from the old shell/engine chunk updater remain only for release history.
-`manifest.json` is intentionally pinned to `1.0.0` with no payloads so old
-clients cannot mutate their signed app bundles.
-
-Do not bump the manifest or restore the old in-place update flow.
+<!-- For the maker: how a release is made is in the app's own repository (RELEASE.md). manifest.json stays at 1.0.0 with no payloads,
+     so that the first versions leave themselves alone. Only app releases may be marked "latest": the site and every copy look there. -->
