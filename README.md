@@ -8,7 +8,7 @@
 
 It listens to the sound, so it doesn't need subtitles, and only the word goes quiet. The original sound is always kept, so you can undo any mute.
 
-This page only holds the downloads and the update feed the app checks. The app isn't open source. It isn't the CleanCut for Apple TV, and it isn't Clean Cut, the free Mac app.
+Built Useful makes it. EnvelopesApp is our account here, named after our first app. This page only holds the downloads and the update feed the app checks. The app isn't open source. It isn't the CleanCut for Apple TV, and it isn't Clean Cut, the free Mac app.
 
 Bought it for an Intel Mac or a Windows PC before? Your version is under [Older versions](https://builtuseful.com/support.html#older).
 
